@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN" data-style="{{style}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{name}} · {{headline}}</title>
+<meta name="description" content="{{headline}}">
+<meta property="og:title" content="{{name}}">
+<meta property="og:description" content="{{headline}}">
+{{icon}}
+<link rel="stylesheet" href="page.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header><nav class="wrap" aria-label="产品导航"><a href="#main">{{name}}</a>{{nav}}</nav></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<h1>{{logo}}{{name}}</h1>
+<p class="headline">{{headline}}</p>
+{{action}}
+{{preview}}
+</div></section>
+{{sections}}
+{{closing}}
+</main>
+</body></html>

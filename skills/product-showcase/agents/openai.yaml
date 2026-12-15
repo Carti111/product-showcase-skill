@@ -1,0 +1,4 @@
+interface:
+  display_name: "软件产品官网生成器"
+  short_description: "从 GitHub 或本地项目提炼卖点，确认简案后制作独立官网或接入已有门户"
+  default_prompt: "用 $product-showcase 为这个软件制作官网，先给我一屏方案和设计风格选项，等我确认后再开发。"
