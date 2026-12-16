@@ -2,21 +2,15 @@
 
 给 Codex 一个 GitHub 仓库或本地软件项目，先拿到一屏官网方案。确认后，生成独立静态官网，或把产品介绍页接入现有网站。
 
-[查看百问官网](https://soft.turan.design/baiwen/) · [安装](#安装) · [使用示例](#使用示例) · [本地体验](#本地体验) · [浏览 133 种设计参考](skills/product-showcase/references/catalog.md)
+[安装](#安装) · [使用示例](#使用示例) · [本地体验](#本地体验) · [浏览 133 种设计参考](skills/product-showcase/references/catalog.md)
 
 ## 实例 · 百问
 
-[百问](https://soft.turan.design/baiwen/) 可以把同一个问题同时发给多个 AI，在一个窗口里并排比较回答。
+[![百问首屏，同一个书店取名问题，三栏并排展示不同回答](examples/baiwen/preview.jpg)](examples/baiwen/README.md)
 
-在百问项目中，可以这样交代任务。
+**[查看完整页面](examples/baiwen/README.md)** · [运行交互示例](examples/baiwen/README.md#本地运行) · [查看制作方案](skills/product-showcase/examples/baiwen.md)
 
-```text
-$product-showcase 给百问做一个 Apple 风格的中文官网。
-首屏把 Logo 和产品名放在同一行，让用户一眼看懂怎么同时问多个 AI。
-用一道示例题教用户选服务、发问题、比较回答，最后提供 Windows 下载。
-```
-
-[查看百问方案](skills/product-showcase/examples/baiwen.md) · [打开线上页面](https://soft.turan.design/baiwen/)
+百问把同一个问题同时发给多个 AI。首屏用一道书店取名题展示三种答案，访客还可以自己选服务、选问题、比较回答。
 
 ## 它会做什么
 

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-product="baiwen">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="description" content="百问把 ChatGPT、Claude、Perplexity 等聊天网页放进一个桌面窗口。在底部输入问题，按 Ctrl + Enter 一起发送。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="百问 · 问一次，并排看多个 AI 的回答" />
+  <meta property="og:description" content="百问把 ChatGPT、Claude、Perplexity 等聊天网页放进一个桌面窗口。在底部输入问题，按 Ctrl + Enter 一起发送。" />
+  <meta property="og:image" content="https://soft.turan.design/icons/baiwen.webp" />
+  <title>百问 · 问一次，并排看多个 AI 的回答</title>
+  <link rel="icon" href="assets/baiwen.webp" />
+  <script>document.documentElement.classList.add('m-enter')</script>
+  <link rel="stylesheet" href="assets/page.css" />
+  <script defer src="assets/examples.js"></script>
+  <script type="module" src="assets/motion/moments.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <nav class="wrap" aria-label="产品导航">
+      <a class="skip skip-link" href="#main">跳到主要内容</a>
+      <a class="brand" href="https://soft.turan.design/" aria-label="返回图然资源库"><img src="assets/baiwen.webp" width="32" height="32" alt="" />百问</a>
+      <a href="#features">功能亮点</a>
+      <a href="#cases">使用场景</a>
+      <a href="#setup">上手体验</a>
+      <a href="https://soft.turan.design/baiwen/manual/">使用手册</a>
+      <a class="nav-download" href="#downloads">下载</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" data-enter aria-labelledby="product-title">
+      <div class="wrap">
+        <div class="hero-text">
+          <div class="product-brand">
+            <img class="logo" width="104" height="104" src="assets/icon.svg" alt="" />
+            <h1 id="product-title" data-moment="liquid-type" data-moment-opts='{"strength":0.3,"radius":0.1}'>百问</h1>
+          </div>
+          <p class="tagline">一次提问，多个 AI 同时回答。</p>
+          <div class="actions btn-row">
+            <a class="download" href="https://soft.turan.design/releases/v1.0.0/baiwen/baiwen-v1.0.0-windows-x64-setup.exe" download>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+    下载百问 Windows 版
+  </a>
+            <a href="#setup">试一试<span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+        <div class="app-frame hero__window" data-ui="baiwen" data-comparison role="group" aria-label="百问分栏演示，内容为预设示例">
+    <div class="titlebar">
+      <span>回答示例</span>
+      <div class="topics" role="group" aria-label="切换示例问题" hidden>
+        <button type="button" aria-pressed="true">起名字</button><button type="button" aria-pressed="false">讲原理</button><button type="button" aria-pressed="false">改文案</button>
+      </div>
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      <div class="exchange">
+        <div class="prompt"><span>你的问题</span>给一家只在雨天开门的书店取个名字，再写一句招牌文案。</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" />ChatGPT</div>
+            <strong>等雨书店</strong>
+            <p>天一落雨，我们就开门。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" />Claude</div>
+            <strong>檐下</strong>
+            <p>借你一方屋檐，读完这一场雨。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" />Perplexity</div>
+            <strong>雨天营业</strong>
+            <p>晴天记下地址，雨天来读书。</p>
+          </div>
+        </div>
+      </div><div class="exchange" hidden>
+        <div class="prompt"><span>你的问题</span>给小朋友解释一下，为什么月亮总跟着我们走？</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>月亮离我们太远了</strong>
+            <p>你走了好几步，从月亮那儿看，就像只挪了一点点。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>看看窗外的树</strong>
+            <p>车开起来，路边的树跑得快，远山跑得慢。月亮更远，看起来就跟你一起走了。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>试个小实验</strong>
+            <p>伸出手指对着远处的楼，左右晃晃脑袋。手指动得多，远处的楼却几乎没动。</p>
+          </div>
+        </div>
+      </div><div class="exchange" hidden>
+        <div class="prompt"><span>你的问题</span>把“系统将于今晚十点停机维护半小时”改写成一条友好的提醒。</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>记得提前保存</strong>
+            <p>今晚 22:00 至 22:30 系统维护，请在十点前保存手头的工作。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>今晚十点，稍歇片刻</strong>
+            <p>我们要花半小时做一次维护。记得先保存，十点半再回来。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>今晚 22:30 恢复服务</strong>
+            <p>系统从 22:00 起暂停使用半小时。请提前保存，感谢理解。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </section>
+    <section id="features" class="chapter white"><div class="wrap">
+    <h2>一个窗口，同时问多家 AI。</h2>
+    <div class="benefits">
+      <article><h3>一次输入，同时发送</h3>
+        <div class="broadcast" aria-hidden="true"><div class="query">怎么向孩子解释月相？<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></div>
+          <div class="targets"><img src="assets/openai.svg" loading="lazy" width="30" height="30" alt="ChatGPT" /><img src="assets/claude-color.svg" loading="lazy" width="30" height="30" alt="Claude" /><img src="assets/perplexity-color.svg" loading="lazy" width="30" height="30" alt="Perplexity" /></div>
+        </div>
+      </article>
+      <article><h3>并排比较回答</h3>
+        <div class="contrast" aria-hidden="true"><span>用比喻讲<br><b>月球像一颗球，太阳照亮它的一半。</b></span><span>做个实验<br><b>拿一只手电筒照着球，换个角度看。</b></span></div>
+      </article>
+      <article><h3>自由调整分栏宽度</h3>
+        <div class="split" aria-hidden="true"><span><img src="assets/openai.svg" loading="lazy" width="30" height="30" alt="ChatGPT" /></span><span><img src="assets/claude-color.svg" loading="lazy" width="30" height="30" alt="Claude" /></span><span><img src="assets/perplexity-color.svg" loading="lazy" width="30" height="30" alt="Perplexity" /></span></div>
+      </article>
+      <article><h3>沿用已有账号，无需 API Key</h3>
+        <div class="accounts"><span><img src="assets/openai.svg" loading="lazy" width="30" height="30" alt="ChatGPT" /><span aria-hidden="true">ChatGPT</span></span><span><img src="assets/claude-color.svg" loading="lazy" width="30" height="30" alt="Claude" /><span aria-hidden="true">Claude</span></span><span><img src="assets/perplexity-color.svg" loading="lazy" width="30" height="30" alt="Perplexity" /><span aria-hidden="true">Perplexity</span></span></div>
+      </article>
+    </div>
+  </div></section>
+    <section id="cases" class="chapter night"><div class="wrap">
+      <h2>同一个问题，不同的思路。</h2>
+      <div class="app-frame hero__window" data-ui="baiwen" data-comparison role="group" aria-label="百问分栏演示，内容为预设示例">
+    <div class="titlebar">
+      <span>场景示例</span>
+      <div class="topics" role="group" aria-label="切换示例问题" hidden>
+        <button type="button" aria-pressed="true">学习研究</button><button type="button" aria-pressed="false">内容创作</button><button type="button" aria-pressed="false">编程开发</button><button type="button" aria-pressed="false">日常生活</button>
+      </div>
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      <div class="exchange">
+        <div class="prompt"><span>你的问题</span>给小朋友解释一下，为什么月亮总跟着我们走？</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>月亮离我们太远了</strong>
+            <p>你走了好几步，从月亮那儿看，就像只挪了一点点。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>看看窗外的树</strong>
+            <p>车开起来，路边的树跑得快，远山跑得慢。月亮更远，看起来就跟你一起走了。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>试个小实验</strong>
+            <p>伸出手指对着远处的楼，左右晃晃脑袋。手指动得多，远处的楼却几乎没动。</p>
+          </div>
+        </div>
+      </div><div class="exchange" hidden>
+        <div class="prompt"><span>你的问题</span>把“系统将于今晚十点停机维护半小时”改写成一条友好的提醒。</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>记得提前保存</strong>
+            <p>今晚 22:00 至 22:30 系统维护，请在十点前保存手头的工作。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>今晚十点，稍歇片刻</strong>
+            <p>我们要花半小时做一次维护。记得先保存，十点半再回来。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>今晚 22:30 恢复服务</strong>
+            <p>系统从 22:00 起暂停使用半小时。请提前保存，感谢理解。</p>
+          </div>
+        </div>
+      </div><div class="exchange" hidden>
+        <div class="prompt"><span>你的问题</span>订单表按用户查询最近十笔订单很慢，先查什么？</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>看执行计划</strong>
+            <p>先用 EXPLAIN 查看扫描行数。只取十条记录却扫描了整张表，值得继续查。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>检查索引顺序</strong>
+            <p>如果按用户筛选、按时间排序，可以测试以用户 ID 和下单时间组成的联合索引。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>缩小查询范围</strong>
+            <p>列表只展示订单号、时间和金额，就先取这三列。详情等打开订单时再查。</p>
+          </div>
+        </div>
+      </div><div class="exchange" hidden>
+        <div class="prompt"><span>你的问题</span>冰箱里只剩鸡蛋、番茄和隔夜饭，十五分钟能做什么？</div>
+        <div class="panes">
+          <div class="pane">
+            <div class="service"><img src="assets/openai.svg" width="27" height="27" alt="" loading="lazy" />ChatGPT</div>
+            <strong>番茄蛋炒饭</strong>
+            <p>先炒鸡蛋盛出，再把番茄炒到收汁。倒入冷饭炒散，最后把鸡蛋拌回去。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/claude-color.svg" width="27" height="27" alt="" loading="lazy" />Claude</div>
+            <strong>番茄蛋花汤饭</strong>
+            <p>番茄切小块炒出汁，加水和米饭煮透。出锅前淋入蛋液，稍等几秒再轻轻推开。</p>
+          </div><div class="pane">
+            <div class="service"><img src="assets/perplexity-color.svg" width="27" height="27" alt="" loading="lazy" />Perplexity</div>
+            <strong>茄汁蛋包饭</strong>
+            <p>番茄切碎熬成浓汁，拌入热透的米饭。另摊一张薄蛋皮，盖在饭上。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    </div></section>
+    <section id="setup" class="chapter white"><div class="wrap">
+    <h2>三步体验百问</h2>
+    <div data-tutorial hidden>
+      <ol class="progress" aria-label="教程进度"><li>选择服务</li><li>选择问题</li><li>比较回答</li></ol>
+      <div class="workbench">
+        <div data-step>
+          <h3 tabindex="-1">想问哪些 AI？</h3>
+          <div class="choices"><label><input type="checkbox" value="0" checked /><img src="assets/openai.svg" loading="lazy" width="30" height="30" alt="ChatGPT" /><span aria-hidden="true">ChatGPT</span></label><label><input type="checkbox" value="1" checked /><img src="assets/claude-color.svg" loading="lazy" width="30" height="30" alt="Claude" /><span aria-hidden="true">Claude</span></label><label><input type="checkbox" value="2" checked /><img src="assets/perplexity-color.svg" loading="lazy" width="30" height="30" alt="Perplexity" /><span aria-hidden="true">Perplexity</span></label></div>
+          <p role="status" data-count></p>
+          <button class="primary" data-next>下一步</button>
+        </div>
+        <div data-step hidden>
+          <h3 tabindex="-1">想问什么？</h3>
+          <div class="templates"><button aria-pressed="true" data-topic="0">学习研究</button><button aria-pressed="false" data-topic="1">内容创作</button><button aria-pressed="false" data-topic="2">编程开发</button><button aria-pressed="false" data-topic="3">日常生活</button></div>
+          <div class="composer"><textarea rows="2" readonly aria-label="示例问题，按 Ctrl 加回车发送"></textarea>
+            <button class="primary" data-send>发送示例</button></div>
+          <p data-recipients></p>
+          <div class="step-links"><button data-back>上一步</button></div>
+        </div>
+        <div data-step hidden>
+          <h3 tabindex="-1">对比示例回答</h3>
+          <p data-question></p>
+          <div class="results"></div>
+          <div class="step-links"><button data-back>换个问题</button><button data-reset>重新体验</button></div>
+        </div>
+      </div>
+    </div>
+    <details class="install"><summary>安装指南</summary>
+      <ol><li>下载并运行 Windows x64 安装包，按提示安装百问。</li><li>打开右下角菜单，选择要使用的服务，隐藏其余窗口。按各网页的提示分别登录。</li><li>在底部输入框写下问题，按 <code>Ctrl + Enter</code> 或点击发送按钮。各个网页会在自己的窗口里回答。</li></ol>
+      <a href="https://soft.turan.design/baiwen/manual/">查看完整使用手册 ›</a>
+    </details>
+  </div></section>
+    <section class="chapter white" id="faq"><div class="wrap faq">
+    <h2>常见问题</h2>
+    <details><summary>使用百问需要付费吗？</summary><p>本页可以直接下载安装包。第三方 AI 的免费额度、订阅和收费标准由各服务自行决定。</p></details><details><summary>需要填写 API Key 吗？</summary><p>日常同屏提问直接使用各站点的聊天网页，在网页内登录即可。</p></details><details><summary>需要单独注册 AI 账号吗？</summary><p>百问直接打开各服务的网页。需要登录时，请使用对应的账号。百问不提供账号或聊天额度，各站点的收费和隐私政策分别适用。</p></details><details><summary>可以只问其中几个 AI 吗？</summary><p>可以。先在右下角菜单中隐藏不想参与的服务。要恢复时，从「添加服务」中重新选择。</p></details><details><summary>哪些网页会收到我的输入？</summary><p>文字会在输入时同步到所有已启用的聊天网页。请先隐藏不需要的服务，避免输入敏感信息。</p></details><details><summary>只有一个网页没回答，怎么办？</summary><p>先检查那一栏是否需要登录或完成验证，再尝试在该网页内直接提问。第三方网页改版也可能影响同步输入和发送。</p></details><details><summary>支持哪些操作系统？</summary><p>百问支持 Windows、macOS 和 Linux。本页目前仅提供 Windows x64 安装包。</p></details>
+  </div></section>
+    <section class="chapter" id="downloads"><div class="wrap">
+      <img src="assets/icon.svg" width="90" height="90" loading="lazy" alt="" />
+      <h2>一个窗口，更多答案。</h2>
+      <a class="download" href="https://soft.turan.design/releases/v1.0.0/baiwen/baiwen-v1.0.0-windows-x64-setup.exe" download>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+    下载百问 Windows 版
+  </a>
+      <details><summary>版本与校验信息</summary><p>v1.0.0 · 发布候选 · Windows x64 安装包 · 73.9 MB</p>
+        <p>baiwen-v1.0.0-windows-x64-setup.exe</p><code>SHA-256 71f2435316ad7e6b06d3bf4f0f4dc3dddfd3b74aadccdd9366b8be6360c1c594</code>
+      </details>
+    </div></section>
+  </main>
+</body>
+</html>
