@@ -22,18 +22,13 @@
 
 ## 安装
 
-推荐一次安装 **Product Showcase 和 [Taste](https://github.com/Leonxlnx/taste-skill)**。准备 Git 和 Node.js 22+，在终端运行以下命令。
+**只需安装 Product Showcase。** 设计规范、素材和验收脚本已包含在同一个目录中，无需联网补装 Taste。
 
-```sh
-git clone --depth 1 https://github.com/Carti111/product-showcase-skill.git
-node product-showcase-skill/install.mjs
-```
+1. [下载仓库 ZIP](https://github.com/Carti111/product-showcase-skill/archive/refs/heads/main.zip) 并解压，找到 [skills/product-showcase](skills/product-showcase)。如果收到的是单独的 `product-showcase.zip`，解压后直接使用其中的 `product-showcase` 文件夹。
+2. 把整个 `product-showcase` 文件夹复制到下表任选一处，保留 `vendor/`。升级前先备份自己的改动。
+3. 新开 Codex 会话，输入 `$product-showcase 给当前项目做一个中文官网`。
 
-默认安装到当前用户的 `~/.agents/skills/`。安装器会保留已有版本，也会检查 Codex 用户技能目录。缺少 Taste 时从上游下载 [2.5.1 固定版本](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill)，保留其 MIT 许可。已装 Product Showcase 的用户也可以运行此命令补装 Taste。
-
-只给某个项目安装时，改用 `node product-showcase-skill/install.mjs --project "项目路径"`。此模式只检查该项目的 `.agents/skills/`，方便团队共用。安装后打开新的 Codex 会话，输入 `$product-showcase`。
-
-**直接复制目录、从 ZIP 解压或用第三方工具单独安装 Product Showcase 都不会触发安装器。** 离线可手动复制 [skills/product-showcase](skills/product-showcase) 到下列位置，并使用内置设计基准。
+也可以把压缩包交给有文件操作权限的 Codex，告诉它「把包里的 product-showcase 完整安装到当前项目的 .agents/skills 下」。
 
 | 范围 | 安装后的入口文件 |
 | --- | --- |
@@ -44,12 +39,12 @@ node product-showcase-skill/install.mjs
 
 | 项目 | 用途 |
 | --- | --- |
-| Node.js 22+ | 安装器、静态站辅助脚本和 Taste 检查，无需另装 npm 包 |
+| Node.js 22+ | 静态站辅助脚本和 Taste 检查，无需另装 npm 包 |
 | Chrome、Edge 或 Chromium | Taste 真实浏览器验收，找不到时可设置 `CHROME_PATH` |
 | FFmpeg | 可选，用于部分媒体处理 |
 | awesome-design-md、Apple HIG、SwiftUI 文档 | 在线设计参考，无需安装。离线可使用内置五套基础主题 |
 
-安装器只安装两个 Skill，不安装系统软件。已有网站仍按原项目要求安装构建依赖。
+讨论方案时不加载 Taste。确认制作后优先使用环境中已有的完整版本，否则使用内置版本。已有网站仍按原项目要求安装构建依赖。
 
 ## 使用示例
 
@@ -122,11 +117,14 @@ skills/product-showcase/
 ├── assets/       HTML、CSS 和交互脚本
 ├── examples/     方案示例与演示数据
 ├── references/   产品分析、内容取舍、设计与站点接入
-└── scripts/      项目分析、页面生成、检查与本机预览
+├── scripts/      项目分析、页面生成、检查与本机预览
+└── vendor/taste/ 内置设计规范、素材库与验收脚本
 ```
 
 ## 致谢与许可
 
-设计方法参考 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)、[Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) 和 [SwiftUI](https://developer.apple.com/documentation/swiftui/)。在已安装 `design-taste-frontend` 的环境中可结合其设计与验收流程使用。
+设计方法参考 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)、[Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) 和 [SwiftUI](https://developer.apple.com/documentation/swiftui/)。
+
+内置 [Taste 2.5.1](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill)，版权归 Leonxlnx 所有，遵循 [MIT 许可](skills/product-showcase/vendor/taste/LICENSE)。
 
 本仓库原创内容采用 [MIT License](LICENSE)。外部参考资料、第三方软件、商标和素材保留各自的权利与许可。

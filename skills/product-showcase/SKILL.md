@@ -28,7 +28,9 @@ description: 从 GitHub 软件仓库、本地项目、现有产品网址或截�
 
 ## 3. 确认后实现
 
-- 按 [风格目录](references/styles.md) 仅读选定风格。制作或修改页面前读取已安装的 `design-taste-frontend`，在设计和交付验收时执行其适用流程。遵循目标仓库要求和已确认方案。若缺少 Taste，提示可通过 [安装器](https://github.com/Carti111/product-showcase-skill#安装) 补装，使用内置基准继续，并注明未执行 Taste 验收。
+- 仅讨论方案时不加载 Taste。确认制作或明确要求修改页面后，优先使用当前环境可见且包含设计指南和验收脚本的 `design-taste-frontend`，否则读取 [内置 Taste 指南](vendor/taste/GUIDE.md)。无需另装或下载 Taste。
+- 把选中版本的目录记为 TASTE_DIR，内置版为 `SKILL_DIR/vendor/taste`。指南中的 `<skill>`、相对路径及脚本均以该目录为准，内置指南中提到的 Taste 自身 SKILL.md 即 GUIDE.md。设计和验收使用同一版本，按需读取相关参考，避免扫描整个素材库。
+- 按 [风格目录](references/styles.md) 仅读选定风格。执行 Taste 适用的设计流程，遵循目标仓库要求和已确认方案。
 - 按目标只读一份适配说明：[独立站](references/standalone.md)、[多产品门户](references/portal.md)、[已有项目](references/existing.md)。不修改软件本体或擅自改名。只改局部时读取相关组件、配置和上次确认的内容；不要重新生成整站。
 - 把可复用事实、采用的主题、证据文件及版本保存在非公开工作笔记或已有产品配置。复用前核对版本、品牌和下载变动。需要示例时看 [百问](examples/baiwen.md)，不要把百问文案、图标或三栏交互搬给其他产品。
 
