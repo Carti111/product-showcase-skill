@@ -11,14 +11,14 @@ description: 从 GitHub 软件仓库、本地项目、现有产品网址或截�
 
 - 识别项目、当前品牌、目标站和改动范围。按 [项目分析](references/analysis.md) 取证。只读检查，可用 `node "SKILL_DIR/scripts/analyze.mjs" "项目目录"`。只给网址时先定位对应项目。未确认前不建站、不改项目、不运行它的安装或构建脚本。
 - 按 [内容决策](references/decisions.md) 判断实际用户任务，分别选板块、展示和教程。简单产品省略补充功能，复杂产品也无需强做模拟。未指定接入已有站点时默认独立官网。
-- 用户未选风格时，在初次方案列下方五种，可参照 [风格目录](references/styles.md) 另荐一两种。已指定时只展示所选项，如 GPT 对应 OpenAI。此时无需下载各风格全文。
+- 用户未选风格时，默认 Apple，从 [分类目录](references/catalog.md) 按产品用途另荐 1～2 种风格，各附一句特点和链接。只查相关分类，不下载全部设计文档。用户已指定时只展示所选项，如 GPT 对应 OpenAI。也接受目录以外的参考。
 
 ## 2. 一屏确认
 
 用约 6 行给出可直接判断的方案。将括号替换为项目实情，保留可点链接。只列会做的部分。
 
 **〔产品名〕官网** · 〔一句话定位〕<br>
-**风格** [Apple](https://getdesign.md/apple/design-md)（默认） · [Nike](https://getdesign.md/nike/design-md) · [MiniMax](https://getdesign.md/minimax/design-md) · [OpenAI](https://getdesign.md/openai/design-md) · [GitHub](https://getdesign.md/github/design-md)<br>
+**风格** [Apple](https://getdesign.md/apple/design-md)（默认） · 〔按产品推荐〕 · [全部风格](https://github.com/VoltAgent/awesome-design-md#collection)<br>
 **卖点** 〔2～4 项〕<br>
 **页面** 〔实际顺序，用 → 连接〕<br>
 **演示与教程** 〔展示方式、首个操作〕<br>
@@ -28,7 +28,7 @@ description: 从 GitHub 软件仓库、本地项目、现有产品网址或截�
 
 ## 3. 确认后实现
 
-- 按 [风格目录](references/styles.md) 仅读选定风格。遵循目标仓库的设计要求，有 design-taste-frontend 时按其适用流程执行。离开当前团队环境也能使用内置基准。文案、内容与交互以确认方案为先。
+- 按 [风格目录](references/styles.md) 仅读选定风格。制作或修改页面前读取已安装的 `design-taste-frontend`，在设计和交付验收时执行其适用流程。遵循目标仓库要求和已确认方案。若缺少 Taste，提示可通过 [安装器](https://github.com/Carti111/product-showcase-skill#安装) 补装，使用内置基准继续，并注明未执行 Taste 验收。
 - 按目标只读一份适配说明：[独立站](references/standalone.md)、[多产品门户](references/portal.md)、[已有项目](references/existing.md)。不修改软件本体或擅自改名。只改局部时读取相关组件、配置和上次确认的内容；不要重新生成整站。
 - 把可复用事实、采用的主题、证据文件及版本保存在非公开工作笔记或已有产品配置。复用前核对版本、品牌和下载变动。需要示例时看 [百问](examples/baiwen.md)，不要把百问文案、图标或三栏交互搬给其他产品。
 

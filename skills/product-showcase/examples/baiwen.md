@@ -1,7 +1,7 @@
 # 百问的确认卡示例
 
 **百问官网** · 一次提问，多个 AI 同时回答。<br>
-**风格** [Apple](https://getdesign.md/apple/design-md)（默认） · [Nike](https://getdesign.md/nike/design-md) · [MiniMax](https://getdesign.md/minimax/design-md) · [OpenAI](https://getdesign.md/openai/design-md) · [GitHub](https://getdesign.md/github/design-md)<br>
+**风格** [Apple](https://getdesign.md/apple/design-md) 产品大图（默认） · [Claude](https://getdesign.md/claude/design-md) 暖色阅读 · [DeepSeek](https://getdesign.md/deepseek/design-md) 浅蓝问答 · [全部风格](https://github.com/VoltAgent/awesome-design-md#collection)<br>
 **卖点** 同时发送、并排比较、调整分栏、沿用已有账号。<br>
 **页面** 首屏 → 卖点 → 场景 → 三步体验 → 常见问题 → 下载<br>
 **演示与教程** 本地预设回答，选服务、选问题、比较和放大回答。<br>

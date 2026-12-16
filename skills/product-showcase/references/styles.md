@@ -1,6 +1,6 @@
 # 快速选风格
 
-默认五选。说“GPT 风格”时按 OpenAI 官网理解；若明确要求 ChatGPT 对话布局，按其提供的参考处理。风格仅用于视觉，保留产品原名、图标和事实。无需让用户选择技术栈。
+优先按用户点名的品牌或截图设计。未指定时默认 Apple，按产品任务从 [完整分类目录](catalog.md) 挑选备选。说“GPT 风格”时按 OpenAI 官网理解。风格仅用于视觉，保留产品原名、图标和事实。以下五套提供现成的本地基础样式。
 
 | 名称与目录 | 一眼能看出的特点 | 合适内容 |
 |---|---|---|
@@ -10,7 +10,7 @@
 | OpenAI · openai | 黑白编辑式布局、宽幅媒体 | AI 产品、研究 |
 | GitHub · github | 网格线、技术排版、亮暗对比 | 工程、命令行 |
 
-额外只推荐一两种，写品牌名与短特征。例如写作选 Claude 暖色阅读或 Notion 清爽文档，开发选 Cursor 编辑器或 Linear 深色工具，创意选 Figma 多彩，媒体选 Spotify 深色高对比，通用 AI 可选 DeepSeek 浅蓝通透。参考链接格式 https://getdesign.md/品牌小写/design-md 。
+额外只推荐一两种，写品牌名与短特征。例如写作选 Claude 暖色阅读或 Notion 清爽文档，开发选 Cursor 编辑器或 Linear 深色工具，创意选 Figma 多彩，媒体选 Spotify 深色高对比，通用 AI 可选 DeepSeek 浅蓝通透。使用目录中的真实链接，避免用品牌名猜网址。
 
 用户指定其他品牌时到 [awesome-design-md 目录](https://github.com/VoltAgent/awesome-design-md) 检索实际条目。确认后只读选中的 DESIGN.md，如 [Apple](https://github.com/VoltAgent/awesome-design-md/blob/main/design-md/apple/DESIGN.md)。条目名和路径以仓库实际内容为准。也接受用户给定的网址和截图。无法联网时用下面的本地基准和表内特征，说明未读到的材料。不要复制品牌专属画面或网站源码。
 

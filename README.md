@@ -2,7 +2,21 @@
 
 给 Codex 一个 GitHub 仓库或本地软件项目，先拿到一屏官网方案。确认后，生成独立静态官网，或把产品介绍页接入现有网站。
 
-[安装](#安装) · [使用示例](#使用示例) · [本地体验](#本地体验) · [设计参考](#设计参考)
+[查看百问官网](https://soft.turan.design/baiwen/) · [安装](#安装) · [使用示例](#使用示例) · [本地体验](#本地体验) · [浏览 133 种设计参考](skills/product-showcase/references/catalog.md)
+
+## 实例 · 百问
+
+[百问](https://soft.turan.design/baiwen/) 可以把同一个问题同时发给多个 AI，在一个窗口里并排比较回答。
+
+在百问项目中，可以这样交代任务。
+
+```text
+$product-showcase 给百问做一个 Apple 风格的中文官网。
+首屏把 Logo 和产品名放在同一行，让用户一眼看懂怎么同时问多个 AI。
+用一道示例题教用户选服务、发问题、比较回答，最后提供 Windows 下载。
+```
+
+[查看百问方案](skills/product-showcase/examples/baiwen.md) · [打开线上页面](https://soft.turan.design/baiwen/)
 
 ## 它会做什么
 
@@ -14,20 +28,34 @@
 
 ## 安装
 
-在已安装 Git 的终端运行以下命令，或直接[下载 ZIP](https://github.com/Carti111/product-showcase-skill/archive/refs/heads/main.zip)。
+推荐一次安装 **Product Showcase 和 [Taste](https://github.com/Leonxlnx/taste-skill)**。准备 Git 和 Node.js 22+，在终端运行以下命令。
 
 ```sh
 git clone --depth 1 https://github.com/Carti111/product-showcase-skill.git
+node product-showcase-skill/install.mjs
 ```
 
-将仓库中的 [skills/product-showcase](skills/product-showcase) **整个目录**复制到下列任一位置。已有同名目录时，先备份自己的改动。
+默认安装到当前用户的 `~/.agents/skills/`。安装器会保留已有版本，也会检查 Codex 用户技能目录。缺少 Taste 时从上游下载 [2.5.1 固定版本](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill)，保留其 MIT 许可。已装 Product Showcase 的用户也可以运行此命令补装 Taste。
+
+只给某个项目安装时，改用 `node product-showcase-skill/install.mjs --project "项目路径"`。此模式只检查该项目的 `.agents/skills/`，方便团队共用。安装后打开新的 Codex 会话，输入 `$product-showcase`。
+
+**直接复制目录、从 ZIP 解压或用第三方工具单独安装 Product Showcase 都不会触发安装器。** 离线可手动复制 [skills/product-showcase](skills/product-showcase) 到下列位置，并使用内置设计基准。
 
 | 范围 | 安装后的入口文件 |
 | --- | --- |
 | 当前项目 | `<项目根目录>/.agents/skills/product-showcase/SKILL.md` |
 | 当前用户 | `~/.agents/skills/product-showcase/SKILL.md` |
 
-打开新的 Codex 会话，输入 `$product-showcase`。辅助脚本使用 Node.js 22 或更高版本，无需安装 npm 依赖。
+### 运行环境
+
+| 项目 | 用途 |
+| --- | --- |
+| Node.js 22+ | 安装器、静态站辅助脚本和 Taste 检查，无需另装 npm 包 |
+| Chrome、Edge 或 Chromium | Taste 真实浏览器验收，找不到时可设置 `CHROME_PATH` |
+| FFmpeg | 可选，用于部分媒体处理 |
+| awesome-design-md、Apple HIG、SwiftUI 文档 | 在线设计参考，无需安装。离线可使用内置五套基础主题 |
+
+安装器只安装两个 Skill，不安装系统软件。已有网站仍按原项目要求安装构建依赖。
 
 ## 使用示例
 
@@ -37,6 +65,10 @@ $product-showcase 根据 https://github.com/owner/repo 制作中文独立官网�
 
 ```text
 $product-showcase 为当前项目制作官网，参考 GitHub 风格，用真实截图展示编辑器。
+```
+
+```text
+$product-showcase 给这个协作工具做独立官网，参考 Linear，用一个任务从创建到完成的过程演示产品。
 ```
 
 ```text
@@ -62,6 +94,21 @@ node scripts/preview.mjs ../../demo-site 4173
 
 ## 设计参考
 
+**[按 11 个分类浏览 133 个设计参考](skills/product-showcase/references/catalog.md)** · [上游最新目录](https://github.com/VoltAgent/awesome-design-md#collection)
+
+可以直接点名品牌，也可以发网址或截图。没有偏好时默认 Apple，方案会根据产品推荐少量合适的方向。确认后只读取选中的设计文档。
+
+| 产品方向 | 可参考的风格 |
+| --- | --- |
+| AI 对话与搜索 | Claude、Gemini、DeepSeek、Perplexity |
+| 开发工具 | Cursor、Vercel、Supabase、Raycast |
+| 效率与协作 | Linear、Notion、Todoist、Loom |
+| 设计与创作 | Figma、Framer、Webflow、Sketch |
+| 媒体与硬件 | Spotify、DJI、PlayStation、Tesla |
+| 金融与电商 | Stripe、PayPal、Shopify、Airbnb |
+
+### 离线可用的五套基础主题
+
 | 风格 | 特点 |
 | --- | --- |
 | [Apple](https://getdesign.md/apple/design-md)（默认） | 留白、产品主体、蓝色操作按钮 |
@@ -70,7 +117,7 @@ node scripts/preview.mjs ../../demo-site 4173
 | [OpenAI](https://getdesign.md/openai/design-md) | 黑白编辑式布局、宽幅媒体 |
 | [GitHub](https://getdesign.md/github/design-md) | 网格、工程文档和终端示例 |
 
-以上是五种内置基础主题。也可提供其他网址或截图作为设计参考。品牌名称仅用于说明风格，使用时请自行核实素材和商标授权。
+其他风格由 Codex 根据选定参考定制构图、排版和交互。目录中的链接是设计参考，只有上表五套随附现成的 CSS。保留自己的产品品牌，使用素材时请核实授权。
 
 ## 目录
 

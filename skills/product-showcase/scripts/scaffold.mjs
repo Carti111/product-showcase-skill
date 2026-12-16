@@ -12,8 +12,10 @@ const esc = s => {
   return s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 }
 const name=esc(p.name), headline=esc(p.tagline), label=esc(p.action?.label)
-const style=p.style || 'apple'
-if (!['apple','nike','minimax','openai','github'].includes(style)) throw Error('未知基础样式')
+const bases=['apple','nike','minimax','openai','github']
+const reference=esc(p.style ?? 'apple')
+const style=p.baseStyle ?? (bases.includes(reference) ? reference : 'apple')
+if (!bases.includes(style)) throw Error('baseStyle 需为内置基础样式')
 function rows(key,n=2) {
   const list=p[key] ?? []
   if (!Array.isArray(list)) throw Error(key+' 需要数组')
@@ -70,7 +72,7 @@ if (href.startsWith('#')) {
 }
 const action=`<a class="primary" href="${esc(href)}">${label}</a>`
 const values={
-  name,headline,style,action,
+  name,headline,style,reference,action,
   icon:logo?`<link rel="icon" href="${logo}">`:'',
   logo:logo?`<img class="logo" alt="" src="${logo}">`:'',
   preview:image?`<img class="preview" src="${image}" alt="${esc(p.alt)}">`:p.preview?`<pre>${esc(p.preview)}</pre>`:'',
@@ -84,3 +86,4 @@ for(const [src,dest] of files) copyFileSync(src,resolve(out,dest))
 for(const asset of ['page.css','demo.js']) copyFileSync(new URL(asset,assets),resolve(out,asset))
 writeFileSync(resolve(out,'index.html'),html)
 console.log('生成完成',out)
+if (reference!==style) console.log('已记录设计参考。请按选定文档定制 index.html 和 page.css，再验收页面。')
